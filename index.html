@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x成人_成人身心健康指南_成年生活品质提升</title>
+<meta name="description" content="x成人是专注于成年人群身心健康与生活品质的品牌，为成年人提供科学的健康知识、压力管理、运动营养与情感关系指导，帮助每一位成年人建立健康、自信、有品质的成年生活。">
+<meta name="keywords" content="x成人,成人健康,成年生活,身心健康,压力管理,成年教育">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xchengren.com/">
+<meta property="og:title" content="x成人_成人身心健康指南_成年生活品质提升">
+<meta property="og:description" content="x成人为成年人提供科学的健康知识、压力管理、运动营养与情感关系指导，建立健康自信的成年生活。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "x成人",
+  "url": "https://www.xchengren.com/",
+  "description": "x成人是专注于成年人群身心健康与生活品质的品牌，提供科学的健康知识与生活方式指导。",
+  "sameAs": ["https://www.xchengren.com/about"]
+}
+</script>
+<style>
+:root{
+  --main:#2f6f8f;
+  --main-dark:#1f4f66;
+  --main-light:#e6f0f4;
+  --accent:#d98c4a;
+  --accent-light:#fbf0e6;
+  --ink:#1d2b33;
+  --muted:#5b6b74;
+  --line:#d7e2e8;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,102,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--main-dark);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+.container{width:min(1140px,92%);margin:0 auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--main-dark);}
+.brand .logo{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--main-dark);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap;align-items:center;}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--main-light);color:var(--main-dark);text-decoration:none;}
+.main-nav a.active{background:var(--main);color:#fff;}
+.header-cta{
+  background:var(--accent);color:#fff;border:none;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.92rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:#c77a38;transform:translateY(-1px);}
+.header-cta:focus-visible{outline:3px solid #f0c9a0;outline-offset:2px;}
+
+/* 英雄区 */
+.hero{
+  background:linear-gradient(150deg,#e6f0f4 0%,#f6f9fb 60%,#fbf0e6 100%);
+  padding:4rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero-badge{
+  display:inline-block;background:var(--white);color:var(--main-dark);
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .9rem;
+  font-size:.85rem;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  line-height:1.28;color:var(--main-dark);margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero p.lead{font-size:1.06rem;color:var(--muted);margin-bottom:1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--main);color:#fff;border-color:var(--main);}
+.btn-primary:hover{background:var(--main-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--main-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--main);text-decoration:none;background:var(--main-light);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:var(--main-dark);}
+.hero-stats .lab{font-size:.85rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:var(--radius);box-shadow:var(--shadow);width:100%;
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-card{
+  position:absolute;bottom:-14px;left:-14px;background:var(--white);
+  border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--main-dark);border:1px solid var(--line);
+}
+
+/* 通用区块 */
+.section{padding:3.6rem 0;}
+.section.alt{background:var(--white);}
+.section-head{max-width:720px;margin-bottom:2.2rem;}
+.section-head .tag{
+  color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:2px;
+  display:inline-block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--main-dark);margin-bottom:.6rem;line-height:1.4;}
+.section-head p{color:var(--muted);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,79,102,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4de;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--main-light);color:var(--main-dark);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--main-dark);margin-bottom:.5rem;}
+.card p{font-size:.93rem;color:var(--muted);}
+
+/* 文章列表 */
+.article-tools{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  width:200px;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:transparent;}
+.search-hint{width:100%;font-size:.85rem;color:var(--accent);min-height:1.2em;}
+
+.article-card{
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.article-card img{aspect-ratio:16/10;object-fit:cover;}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.article-body .meta{font-size:.8rem;color:var(--accent);font-weight:600;}
+.article-body h3{font-size:1.02rem;color:var(--main-dark);line-height:1.5;}
+.article-body p{font-size:.9rem;color:var(--muted);flex:1;}
+.article-actions{display:flex;gap:.6rem;margin-top:.4rem;align-items:center;}
+.act-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.act-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b8672a;}
+.act-btn.faved{background:var(--main-light);border-color:var(--main);color:var(--main-dark);}
+.act-btn:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+.empty-hint{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;}
+
+/* 数据/介绍双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split h2{color:var(--main-dark);font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:1rem;line-height:1.45;}
+.split p{color:var(--muted);margin-bottom:.9rem;}
+.checklist{list-style:none;display:grid;gap:.55rem;margin-top:.6rem;}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink);}
+.checklist li::before{content:"✓";color:var(--accent);font-weight:800;}
+
+/* 时间线 */
+.timeline{display:grid;gap:1.2rem;}
+.tl-item{
+  display:grid;grid-template-columns:90px 1fr;gap:1.2rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;
+}
+.tl-item .year{font-weight:800;color:var(--main);font-size:1.05rem;}
+.tl-item h3{font-size:1rem;color:var(--main-dark);margin-bottom:.3rem;}
+.tl-item p{font-size:.9rem;color:var(--muted);}
+
+/* 引用 */
+.quote-block{
+  background:linear-gradient(135deg,var(--main-dark),var(--main));
+  color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;
+}
+.quote-block p{font-size:clamp(1rem,2vw,1.25rem);line-height:1.8;max-width:760px;margin:0 auto 1rem;}
+.quote-block span{font-size:.88rem;opacity:.85;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px;margin:0 auto;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--main-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--main-light);}
+.faq-q .arrow{transition:transform .2s;color:var(--accent);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);}
+
+/* 订阅 */
+.subscribe{
+  background:var(--accent-light);border-radius:var(--radius);padding:2.4rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:var(--main-dark);font-size:clamp(1.25rem,2.5vw,1.6rem);margin-bottom:.5rem;}
+.subscribe p{color:var(--muted);font-size:.94rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1;min-width:170px;border:1px solid #e2c9ae;border-radius:999px;
+  padding:.65rem 1.1rem;font-size:.92rem;background:var(--white);
+}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.sub-form button{
+  background:var(--main);color:#fff;border:none;border-radius:999px;
+  padding:.65rem 1.4rem;font-weight:600;font-size:.92rem;transition:.2s;
+}
+.sub-form button:hover{background:var(--main-dark);}
+.sub-msg{font-size:.85rem;color:#3c7a4a;margin-top:.5rem;min-height:1.1em;}
+
+/* 页脚 */
+.site-footer{background:var(--main-dark);color:#d5e4ea;padding:2.8rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.88rem;opacity:.85;margin-bottom:.5rem;}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;}
+.site-footer a{color:#c4dbe4;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;opacity:.8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.2rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--main-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:.8rem 4%;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .main-nav a{padding:.6rem .5rem;}
+  .header-cta{display:none;}
+  .grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  .section{padding:2.6rem 0;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .tl-item{grid-template-columns:1fr;gap:.4rem;}
+  .subscribe{padding:1.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="x成人品牌首页">
+      <span class="logo" aria-hidden="true">X</span>
+      <span>x成人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">健康专题</a></li>
+        <li><a href="#insights">生活洞察</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#footprint">品牌足迹</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="shareBtn">分享本页</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">成年人的身心健康指南 · 2026</span>
+        <h1>x成人</h1>
+        <p class="lead">x成人专注于成年人群的身心健康与生活品质，以科学、温和、可执行的方式，陪伴每一位成年人理解自己的身体、情绪与关系，把健康变成日常习惯，而不是短期任务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览健康专题</a>
+          <a class="btn btn-ghost" href="#stories">阅读真实故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">12.6万+</div><div class="lab">成年用户持续关注</div></div>
+          <div><div class="num">38</div><div class="lab">身心健康专题</div></div>
+          <div><div class="num">96%</div><div class="lab">内容满意度反馈</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="成年人在清晨进行舒展运动，关注身心健康与生活节奏" width="900" height="675" loading="eager">
+        <div class="hero-card">每天 15 分钟，为自己的成年生活留白</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">健康专题</span>
+        <h2>围绕成年生活的四大健康支柱</h2>
+        <p>x成人认为，成年人的健康不是单点问题，而是身体、情绪、关系与节奏共同作用的结果。我们把复杂的健康知识拆解成可执行的日常模块，让成年生活更有掌控感。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>身体管理</h3>
+          <p>从睡眠质量、久坐修复到体能与代谢，帮助成年人建立可持续的身体维护习惯，而不是依赖临时突击。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>情绪韧性</h3>
+          <p>成年人的压力常来自看不见的地方。x成人提供情绪识别、压力管理与人际边界的方法，让情绪被理解而非被压抑。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>关系经营</h3>
+          <p>亲密关系、家庭沟通与职场协作都需要练习。我们以成年人的视角讨论边界、信任与表达，减少无效内耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>生活节奏</h3>
+          <p>把工作、休息与自我时间重新排布，让成年生活不再只是完成任务，而是拥有属于自己的呼吸感与节奏感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="insights">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">生活洞察</span>
+        <h2>成年生活的最新观察与实用解析</h2>
+        <p>以下内容由 x成人编辑部整理，结合健康研究与真实生活场景，为成年读者提供可读、可用的生活洞察。你可以按标签筛选，也可以用关键词搜索感兴趣的主题。</p>
+      </div>
+
+      <div class="article-tools">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="body">身体管理</button>
+        <button class="chip" data-filter="mind">情绪韧性</button>
+        <button class="chip" data-filter="relation">关系经营</button>
+        <button class="chip" data-filter="rhythm">生活节奏</button>
+        <div class="search-box">
+          <input type="search" id="articleSearch" placeholder="搜索专题关键词…" aria-label="搜索专题关键词">
+        </div>
+        <div class="search-hint" id="searchHint" aria-live="polite"></div>
+      </div>
+
+      <div class="grid grid-3" id="articleGrid">
+
+        <article class="article-card" data-cat="body" data-title="成年人睡眠修复指南">
+          <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=700&q=70" alt="安静的卧室环境，成年人睡眠修复与深度休息" loading="lazy">
+          <div class="article-body">
+            <span class="meta">身体管理 · 2026 年 11 月</span>
+            <h3>成年人睡眠修复指南：从今晚开始改三件小事</h3>
+            <p>睡眠不是意志力问题，而是节律问题。固定起床时间、减少睡前蓝光、给情绪一个收尾动作，是成年人恢复精力的第一步。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="128">赞 128</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="mind" data-title="成年人的压力管理">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="成年人在户外静坐冥想，进行压力管理与情绪调节" loading="lazy">
+          <div class="article-body">
+            <span class="meta">情绪韧性 · 2026 年 10 月</span>
+            <h3>压力不会消失，但成年人可以学会与它共处</h3>
+            <p>把压力具象化，分辨哪些是可行动的部分，哪些是需要接受的部分。成年人真正的韧性，来自对自身状态的准确理解。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="96">赞 96</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="relation" data-title="亲密关系沟通练习">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="两位成年人在咖啡馆平静交谈，练习亲密关系沟通" loading="lazy">
+          <div class="article-body">
+            <span class="meta">关系经营 · 2026 年 10 月</span>
+            <h3>亲密关系里的成年人：先表达感受，再讨论对错</h3>
+            <p>很多争执并不源于事件本身，而源于未被听见的感受。练习用「我感到」开头，往往能让沟通从对抗转向合作。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="152">赞 152</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="rhythm" data-title="成年人的下班后时间">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="成年人在傍晚散步，重新安排下班后的生活节奏" loading="lazy">
+          <div class="article-body">
+            <span class="meta">生活节奏 · 2026 年 9 月</span>
+            <h3>下班后的两小时，决定成年生活的质感</h3>
+            <p>不必把休息也变成任务。给下班后设一个低门槛的仪式，比如散步、拉伸或读十页书，让大脑从工作模式平滑切换。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="87">赞 87</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="body" data-title="久坐成年人运动方案">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="成年人在健身房进行力量训练，改善久坐带来的身体问题" loading="lazy">
+          <div class="article-body">
+            <span class="meta">身体管理 · 2026 年 9 月</span>
+            <h3>久坐成年人的每周运动方案：少而稳定胜过多而中断</h3>
+            <p>每周三次、每次三十分钟的中等强度运动，配合每小时起身活动，已经足够改善大多数成年人的久坐疲劳。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="134">赞 134</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="mind" data-title="成年人自我边界建立">
+          <img src="https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?auto=format&fit=crop&w=700&q=70" alt="成年人在安静空间阅读，思考自我边界与情绪表达" loading="lazy">
+          <div class="article-body">
+            <span class="meta">情绪韧性 · 2026 年 8 月</span>
+            <h3>建立边界不是冷漠，而是成年人对自己负责</h3>
+            <p>学会说「我需要一点时间」，是成年人关系里的必修课。清晰的边界让善意可持续，也让关系更长久。</p>
+            <div class="article-actions">
+              <button class="act-btn like-btn" data-likes="118">赞 118</button>
+              <button class="act-btn fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint" style="display:none;">没有找到匹配的专题，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="container split">
+      <div>
+        <h2>成年人的故事，也值得被认真对待</h2>
+        <p>x成人相信，真实故事比说教更有力量。我们记录成年人如何在加班、育儿、转行与关系变化中，重新找到自己的生活重心。这些故事没有标准答案，却能让读者感到并不孤单。</p>
+        <p>我们的编辑原则是：不制造焦虑，不承诺奇迹，只提供可以验证的方法与可以借鉴的经历。每一个专题都经过多轮校对，确保表达准确、语气克制。</p>
+        <ul class="checklist">
+          <li>以成年人的真实生活场景为出发点</li>
+          <li>内容经过编辑审校与来源梳理</li>
+          <li>强调可执行的小步骤，而非抽象口号</li>
+          <li>尊重隐私，故事均经讲述者同意后整理</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="成年人在工作与生活中协作交流，形成健康的支持关系" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="footprint">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">品牌足迹</span>
+        <h2>x成人的成长时间线</h2>
+        <p>从几个人的健康笔记，到服务十二万成年读者的品牌，x成人始终围绕一个朴素目标：让成年生活更健康、更从容。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="year">2019</div>
+          <div><h3>品牌起步</h3><p>x成人以健康笔记的形式开始记录成年人的睡眠、运动与情绪状态，第一批读者来自真实的线下分享会。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="year">2021</div>
+          <div><h3>专题体系成型</h3><p>围绕身体管理、情绪韧性与关系经营建立起系统的专题结构，内容从碎片化记录走向可检索的知识库。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="year">2023</div>
+          <div><h3>真实故事栏目上线</h3><p>开始邀请成年读者讲述自己的调整经历，让健康话题从知识层面进入真实生活场景。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="year">2025</div>
+          <div><h3>生活节奏研究计划</h3><p>x成人发起成年人生活节奏观察，收集上千份日常记录，提炼出更贴近现实的作息与休息建议。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="year">2026</div>
+          <div><h3>持续陪伴</h3><p>十二万成年读者在 x成人找到属于自己的节奏，我们继续以克制的表达和扎实的内容陪伴每一次改变。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quote-block">
+        <p>「成年不是把一切扛住，而是学会分辨什么值得承担，什么可以放下。x成人想做的，是把这份分辨力交还给每一个成年人。」</p>
+        <span>—— x成人编辑部</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="tag">常见问答</span>
+        <h2>关于 x成人的常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">x成人的内容适合哪些人阅读？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>x成人的内容面向希望改善身心状态、提升生活品质的成年读者。无论你是职场人、自由职业者还是需要兼顾家庭的成年人，都可以在我们的专题中找到与自己生活节奏匹配的建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容是否具有专业参考价值？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>x成人的内容以公开健康研究、生活实践与真实故事为基础，经过编辑审校与来源梳理。我们提供的是生活方式层面的参考，不替代专业医疗诊断；如有具体健康问题，建议咨询专业人士。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与故事投稿？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>你可以通过页面下方的订阅入口留下联系方式，说明希望分享的成年生活经历。编辑团队会与合适的讲述者进一步沟通，所有公开内容均需获得讲述者同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">专题内容多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>我们保持每月更新两到三篇专题文章的节奏，并在季节交替、作息容易波动的时段推出针对性内容，帮助成年读者及时调整生活节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载 x成人的文章吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>欢迎在注明来源并保留原文链接的前提下进行非商业转载。商业合作或内容授权请通过订阅入口留言，我们会尽快回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>订阅 x成人 · 每周一封成年生活信</h2>
+          <p>每周我们整理一条可执行的小建议、一份真实故事和一篇专题精选，帮助你把成年生活过得更稳、更健康。留下邮箱即可加入，随时可以退订。</p>
+          <p style="margin-top:.7rem;font-size:.85rem;color:#8a6a4c;">已有 12.6 万成年读者订阅 · 我们不会分享你的邮箱</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>x成人</h3>
+        <p>x成人是面向成年人群的身心健康与生活品质品牌，提供身体管理、情绪韧性、关系经营与生活节奏方面的内容与陪伴。</p>
+        <p>让健康成为日常，而不是任务。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#topics">健康专题</a></li>
+          <li><a href="#insights">生活洞察</a></li>
+          <li><a href="#stories">真实故事</a></li>
+          <li><a href="#footprint">品牌足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅每周信</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>邮箱：hello@xchengren.com</p>
+        <p>工作时间：周一至周五 10:00-18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 x成人 · 保留所有权利</span>
+      <span>本页内容为生活方式参考，不构成医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 分享按钮 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给需要的朋友');
+      }).catch(function(){
+        showToast('请复制浏览器地址栏链接进行分享');
+      });
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('articleSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var searchOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      if(catOk && searchOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    if(q){
+      searchHint.textContent = '已为「' + searchInput.value.trim() + '」找到 ' + visible + ' 篇相关专题';
+    } else {
+      searchHint.textContent = '当前共显示 ' + visible + ' 篇专题';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '已赞 ' + (base + 1);
+        showToast('已点赞，感谢你的支持');
+      } else {
+        btn.textContent = '赞 ' + base;
+      }
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已加入收藏，方便以后回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.style.color = '#b1442f';
+      msg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    msg.style.color = '#3c7a4a';
+    msg.textContent = '订阅成功，第一封成年生活信将在一周内送达 ' + email;
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功，欢迎加入 x成人');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+</body>
+</html>
